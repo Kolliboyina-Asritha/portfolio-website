@@ -28,7 +28,7 @@ npm run build
 npm run preview
 ```
 
-Local development runs at: **http://127.0.0.1:5173/**
+development runs at: **https://asritha-portfolio-website.netlify.app/**
 
 ---
 
